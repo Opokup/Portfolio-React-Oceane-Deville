@@ -1,0 +1,19 @@
+.service-card {
+    border: none;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    background-color: #efefef;
+    box-shadow: 0 0.05rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.service-card {
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+.service-card h5 {
+    margin-bottom: 0.75rem;
+}

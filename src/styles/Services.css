@@ -1,0 +1,21 @@
+.services-hero {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.services-divider {
+    width: 500px;
+    height: 4px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    border-radius: 2px;
+}
+
+.sevices-page .row {
+    --bs-gutter-x: 0.75rem;
+    --bs-gutter-y: 0.75rem;
+}
+
+
+

@@ -1,0 +1,32 @@
+.portfolio-hero {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.portfolio-divider {
+    width: 250px;
+    height: 4px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    border-radius: 2px;
+}
+
+.container.portfolio-container {
+  max-width: 1100px;
+}
+
+
+.portfolio-card{
+    transition: all 0.3s ease;
+}
+
+.portfolio-card:hover {
+    background-color: #efefef;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-card .btn:hover {
+    filter: brightness(90%);
+}
+

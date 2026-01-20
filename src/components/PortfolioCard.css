@@ -1,0 +1,14 @@
+.portfolio-card {
+  transition: all 0.3s ease;
+}
+
+.portfolio-card:hover {
+  background-color: #efefef;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.portfolio-img {
+  height: 200px;
+  object-fit: cover;
+}
+

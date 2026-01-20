@@ -1,0 +1,59 @@
+.legal-divider {
+    width: 400px;
+    height: 4px;
+    margin: 10px auto 40px;
+    border-radius: 2px;
+}
+
+.legal-accordion {
+    max-width: 800px;
+}
+
+.legal-accordion .accordion-item {
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.legal-accordion .accordion-body {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.legal-accordion .accordion-button {
+    font-size: 1rem;
+  font-weight: 500;
+}
+
+.legal-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+
+.legal-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.5px;
+}
+
+.legal-list i {
+  font-size: 0.9rem;
+}
+
+.legal-host-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Lien avec icône */
+.legal-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legal-link i {
+  font-size: 1rem;
+}

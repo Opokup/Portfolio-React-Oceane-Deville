@@ -1,0 +1,17 @@
+/*Liens de navigation*/
+.navbar .nav-link {
+    text-transform: uppercase;
+    font-weight: 400;
+    transition: color 0.3s ease, text-decoration 0.3s ease, font-weight 0.3s ease;
+}
+
+/*Lien actif*/
+.navbar .nav-link.active {
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/*Hover*/
+.navbar .nav-link:hover {
+    text-decoration: underline;
+}
